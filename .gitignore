@@ -1,0 +1,6 @@
+.idea/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+*.csv  # 如果数据文件很大，不要提交
